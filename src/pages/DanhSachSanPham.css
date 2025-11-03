@@ -1,0 +1,118 @@
+/* Shopee Product List Page */
+.trang-danh-sach {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1.5rem 1rem;
+}
+
+.tieu-de-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 3px solid #ee4d2d;
+}
+
+.tieu-de-trang {
+    font-size: 1.75rem;
+    font-weight: 500;
+    color: rgba(0, 0, 0, 0.87);
+    letter-spacing: 0;
+    margin: 0;
+    text-transform: capitalize;
+}
+
+.nut-them-moi {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.625rem 1.25rem;
+    background: #ee4d2d;
+    border: none;
+    border-radius: 2px;
+    color: #ffffff;
+    font-weight: 400;
+    font-size: 0.875rem;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.1s cubic-bezier(0, 0, 0.2, 1);
+    box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.09);
+}
+
+.nut-them-moi:hover {
+    background: #d73211;
+    transform: none;
+}
+
+.icon-them {
+    font-size: 1.125rem;
+    font-weight: 400;
+    line-height: 1;
+}
+
+.luoi-san-pham {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 0.625rem;
+    margin-top: 1.25rem;
+}
+
+.thong-bao-trong {
+    text-align: center;
+    padding: 3rem 1.5rem;
+    color: rgba(0, 0, 0, 0.54);
+}
+
+.icon-trong {
+    font-size: 3.5rem;
+    margin-bottom: 0.75rem;
+    opacity: 0.2;
+}
+
+.thong-bao-trong h3 {
+    font-size: 1.25rem;
+    color: rgba(0, 0, 0, 0.87);
+    margin-bottom: 0.375rem;
+    font-weight: 400;
+}
+
+.thong-bao-trong p {
+    font-size: 0.875rem;
+    color: rgba(0, 0, 0, 0.54);
+}
+
+@media (max-width: 1200px) {
+    .luoi-san-pham {
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 1.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .trang-danh-sach {
+        padding: 1.5rem;
+    }
+
+    .tieu-de-container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+
+    .tieu-de-trang {
+        font-size: 2rem;
+    }
+
+    .nut-them-moi {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .luoi-san-pham {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+}

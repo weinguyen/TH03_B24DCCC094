@@ -1,0 +1,95 @@
+/* Shopee Pagination */
+.phan-trang-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 2rem;
+    padding-top: 1.25rem;
+    border-top: none;
+}
+
+.thong-tin-phan-trang {
+    color: rgba(0, 0, 0, 0.54);
+    font-size: 0.875rem;
+}
+
+.dieu-khien-phan-trang {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.nut-phan-trang {
+    min-width: 40px;
+    height: 40px;
+    padding: 0 0.75rem;
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.09);
+    border-radius: 2px;
+    color: rgba(0, 0, 0, 0.87);
+    font-size: 0.875rem;
+    font-weight: 400;
+    cursor: pointer;
+    transition: all 0.1s cubic-bezier(0, 0, 0.2, 1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.05);
+}
+
+.nut-phan-trang:hover:not(:disabled) {
+    background: #ffffff;
+    border-color: #ee4d2d;
+    color: #ee4d2d;
+}
+
+.nut-phan-trang:disabled {
+    opacity: 0.25;
+    cursor: not-allowed;
+    background: #f5f5f5;
+    border-color: rgba(0, 0, 0, 0.09);
+}
+
+.nut-phan-trang.active {
+    background: #ee4d2d;
+    border-color: #ee4d2d;
+    color: #ffffff;
+    font-weight: 500;
+}
+
+.nut-phan-trang.active:hover {
+    background: #ee4d2d;
+    border-color: #ee4d2d;
+    color: #ffffff;
+}
+
+.nut-mui-ten {
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.dau-ba-cham {
+    color: rgba(0, 0, 0, 0.26);
+    padding: 0 0.5rem;
+    font-weight: 400;
+}
+
+@media (max-width: 768px) {
+    .phan-trang-container {
+        margin-top: 2rem;
+    }
+
+    .nut-phan-trang {
+        min-width: 36px;
+        height: 36px;
+        padding: 0 0.5rem;
+        font-size: 0.875rem;
+    }
+
+    .nut-mui-ten {
+        font-size: 1rem;
+    }
+}

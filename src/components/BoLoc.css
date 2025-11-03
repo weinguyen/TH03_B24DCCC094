@@ -1,0 +1,106 @@
+/* Shopee Style Filter Component */
+.bo-loc-container {
+    margin-bottom: 1.25rem;
+}
+
+.bo-loc {
+    display: flex;
+    gap: 0.875rem;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    padding: 1rem;
+    background: #ffffff;
+    border-radius: 2px;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.1);
+}
+
+.nhom-bo-loc {
+    display: flex;
+    flex-direction: column;
+    gap: 0.375rem;
+    flex: 1;
+    min-width: 150px;
+}
+
+.nhan-bo-loc {
+    font-size: 0.75rem;
+    color: rgba(0, 0, 0, 0.54);
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+.o-nhap-bo-loc {
+    padding: 0.5rem 0.75rem;
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.14);
+    border-radius: 2px;
+    color: rgba(0, 0, 0, 0.87);
+    font-size: 0.875rem;
+    outline: none;
+    transition: border-color 0.1s cubic-bezier(0, 0, 0.2, 1);
+}
+
+.o-nhap-bo-loc:focus {
+    border-color: #ee4d2d;
+}
+
+.o-nhap-bo-loc::placeholder {
+    color: rgba(0, 0, 0, 0.26);
+}
+
+/* Select styling */
+.o-nhap-bo-loc[type="number"] {
+    -moz-appearance: textfield;
+}
+
+.o-nhap-bo-loc[type="number"]::-webkit-outer-spin-button,
+.o-nhap-bo-loc[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+select.o-nhap-bo-loc {
+    cursor: pointer;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='rgba(0,0,0,0.54)' d='M10.293 3.293L6 7.586 1.707 3.293A1 1 0 00.293 4.707l5 5a1 1 0 001.414 0l5-5a1 1 0 10-1.414-1.414z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.75rem center;
+    padding-right: 2.25rem;
+}
+
+select.o-nhap-bo-loc option {
+    background: #ffffff;
+    color: rgba(0, 0, 0, 0.87);
+    padding: 0.5rem;
+}
+
+.nut-xoa-bo-loc {
+    padding: 0.5rem 1rem;
+    background: transparent;
+    border: 1px solid #ee4d2d;
+    border-radius: 2px;
+    color: #ee4d2d;
+    font-weight: 400;
+    cursor: pointer;
+    transition: all 0.1s cubic-bezier(0, 0, 0.2, 1);
+    white-space: nowrap;
+    font-size: 0.875rem;
+}
+
+.nut-xoa-bo-loc:hover {
+    background: rgba(238, 77, 45, 0.05);
+}
+
+@media (max-width: 768px) {
+    .bo-loc {
+        flex-direction: column;
+    }
+
+    .nhom-bo-loc {
+        width: 100%;
+        min-width: 100%;
+    }
+
+    .nut-xoa-bo-loc {
+        width: 100%;
+    }
+}

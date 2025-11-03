@@ -1,0 +1,41 @@
+/* Shopee Style Search Bar */
+.thanh-tim-kiem-container {
+    margin-bottom: 1.25rem;
+}
+
+.thanh-tim-kiem {
+    position: relative;
+    max-width: 100%;
+}
+
+.icon-tim-kiem {
+    position: absolute;
+    left: 0.875rem;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 18px;
+    height: 18px;
+    color: rgba(0, 0, 0, 0.54);
+    pointer-events: none;
+}
+
+.o-nhap-tim-kiem {
+    width: 100%;
+    padding: 0.625rem 1rem 0.625rem 2.75rem;
+    background: #ffffff;
+    border: 2px solid rgba(0, 0, 0, 0.14);
+    border-radius: 2px;
+    color: rgba(0, 0, 0, 0.87);
+    font-size: 0.875rem;
+    outline: none;
+    transition: border-color 0.1s cubic-bezier(0, 0, 0.2, 1);
+}
+
+.o-nhap-tim-kiem::placeholder {
+    color: rgba(0, 0, 0, 0.26);
+}
+
+.o-nhap-tim-kiem:focus {
+    border-color: #ee4d2d;
+    box-shadow: 0 0 0 1px #ee4d2d;
+}

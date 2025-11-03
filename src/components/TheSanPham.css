@@ -1,0 +1,173 @@
+/* Shopee Style Product Card */
+.the-san-pham {
+    background: #ffffff;
+    border-radius: 2px;
+    overflow: hidden;
+    transition: all 0.1s cubic-bezier(0, 0, 0.2, 1);
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    border: 1px solid rgba(0, 0, 0, 0.09);
+}
+
+.the-san-pham:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 20px 0 rgba(0, 0, 0, 0.1);
+    border-color: rgba(238, 77, 45, 0.3);
+}
+
+/* Image Container with Overlay */
+.the-san-pham-image {
+    position: relative;
+    width: 100%;
+    height: 240px;
+    overflow: hidden;
+    background: #f5f5f5;
+}
+
+.the-san-pham-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.the-san-pham:hover .the-san-pham-image img {
+    transform: scale(1.08);
+}
+
+.danh-muc-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: rgba(0, 0, 0, 0.4);
+    color: #ffffff;
+    padding: 4px 8px;
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+/* Content Section */
+.the-san-pham-noi-dung {
+    padding: 1.25rem;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.ten-san-pham {
+    font-size: 0.875rem;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 0.87);
+    margin-bottom: 0.5rem;
+    line-height: 1.2rem;
+    height: 2.4rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.thong-tin-hang {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 0.5rem;
+}
+
+.gia-san-pham {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #ee4d2d;
+    display: flex;
+    align-items: baseline;
+}
+
+.gia-san-pham::before {
+    content: '₫';
+    font-size: 0.75rem;
+    margin-right: 2px;
+}
+
+.so-luong-badge {
+    font-size: 0.75rem;
+    color: rgba(0, 0, 0, 0.54);
+    font-weight: 400;
+}
+
+.mo-ta-san-pham {
+    color: rgba(0, 0, 0, 0.54);
+    font-size: 0.75rem;
+    line-height: 1.4;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    margin-top: auto;
+    margin-bottom: 0.5rem;
+}
+
+/* Shopee Style Action Buttons */
+.the-san-pham-hanh-dong {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    border-top: 1px solid rgba(0, 0, 0, 0.09);
+}
+
+.nut-hanh-dong {
+    padding: 0.625rem 0.5rem;
+    border: none;
+    background: transparent;
+    font-size: 0.75rem;
+    font-weight: 400;
+    cursor: pointer;
+    transition: background-color 0.1s cubic-bezier(0, 0, 0.2, 1);
+    text-align: center;
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.54);
+    border-right: 1px solid rgba(0, 0, 0, 0.09);
+}
+
+.nut-hanh-dong:last-child {
+    border-right: none;
+}
+
+.nut-xem {
+    color: #ee4d2d;
+    font-weight: 500;
+}
+
+.nut-xem:hover {
+    background: rgba(238, 77, 45, 0.05);
+}
+
+.nut-sua:hover {
+    background: rgba(0, 0, 0, 0.02);
+}
+
+.nut-xoa-sp {
+    color: rgba(0, 0, 0, 0.54);
+}
+
+.nut-xoa-sp:hover {
+    background: rgba(0, 0, 0, 0.02);
+    color: #ee4d2d;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .the-san-pham-image {
+        height: 200px;
+    }
+
+    .ten-san-pham {
+        font-size: 1rem;
+    }
+
+    .gia-san-pham {
+        font-size: 1.2rem;
+    }
+}
